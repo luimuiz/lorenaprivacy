@@ -1,0 +1,49 @@
+Crie uma landing page em HTML + Tailwind, responsiva (mobile first), inspirada no estilo da plataforma Privacy, focada em conversão para assinatura de conteúdo exclusivo da modelo fictícia **NOME AQUI**.
+
+⚙️ ESPECIFICAÇÕES DE DESIGN:
+- Fundo branco
+- Cor principal: laranja (#F26D21)
+- Tipografia moderna (Poppins ou Montserrat)
+- Layout clean e direto, com destaque para planos de assinatura
+
+📌 ESTRUTURA:
+
+1. HEADER:
+- Banner com imagem (placeholder)
+- Foto de perfil circular sobreposta ao banner
+- Nome: "NOME AQUI"
+- Username: @NOMEAQUI
+- Selo verificado laranja
+- No canto superior esquerdo do banner, exibir:
+  ⭐ 547   👀 236   ❤️ 103.1K
+  (fonte branca com leve sombra)
+
+2. BIO:
+Texto em itálico:
+“20 aninhos e bem cadelinha hahaha 🤭 muitos vídeos amadores com meu namorado,
+muito boquete com tapa na cara 🍆💦 anal, brincando sozinha e com minhas amigas...
+Vem ver as putarias que eu apronto e conversar comigo no chat! 🔥”
+
+3. PREVIEW VÍDEO:
+- Player com vídeo de exemplo (poster + controls)
+
+4. PLANOS DE ASSINATURA:
+- 3 cartões lado a lado (grid), cada um com:
+  • Plano + preço
+  • Botão em laranja vibrante com efeito hover
+  • Ao clicar, botão exibe loading com texto: "⏳ Liberando seu acesso..."
+
+   Planos:
+   1. Acesso Total – R$19,90
+   2. 3 Meses – R$29,90
+   3. 6 Meses – R$59,90
+
+5. CARROSSEL DE IMAGENS:
+- Carrossel horizontal no rodapé com 3 imagens (placeholder)
+- Texto acima: "🔥 Previews do que te espera lá dentro..."
+
+⚡ IMPORTANTE:
+- Usar Tailwind
+- Estrutura semântico (header, section, etc.)
+- Código limpo, pronto para rodar
+- Não inventar libs externas além do Tailwind
